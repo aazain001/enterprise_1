@@ -1,1 +1,2 @@
 builtins = ["spark"]
+extend-exclude = ["*.ipynb"]
